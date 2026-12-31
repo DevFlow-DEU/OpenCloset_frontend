@@ -46,23 +46,7 @@
 }
 
 .cardHeading {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
   margin-bottom: 18px;
-}
-
-.step {
-  display: grid;
-  flex: 0 0 30px;
-  width: 30px;
-  height: 30px;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--color-brand1);
-  color: var(--color-brand3);
-  font-size: 12px;
-  font-weight: var(--font-weight-bold);
 }
 
 .cardHeading h2 {
@@ -71,8 +55,7 @@
   font-weight: var(--font-weight-bold);
 }
 
-.dataList,
-.stepsList {
+.dataList {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -121,39 +104,6 @@
 
 .retention p {
   font-size: 13px;
-}
-
-.stepsList {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  counter-reset: deletion-step;
-}
-
-.stepsList li {
-  position: relative;
-  min-height: 24px;
-  padding-left: 34px;
-  color: var(--color-gray3);
-  font-size: var(--font-size-m);
-  line-height: 1.6;
-  counter-increment: deletion-step;
-}
-
-.stepsList li::before {
-  position: absolute;
-  top: 1px;
-  left: 0;
-  display: grid;
-  width: 22px;
-  height: 22px;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--color-gray1);
-  color: var(--color-gray3);
-  content: counter(deletion-step);
-  font-size: 11px;
-  font-weight: var(--font-weight-bold);
 }
 
 .passwordSection {

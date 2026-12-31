@@ -79,12 +79,11 @@ export default function DeleteAccount() {
         <section className={styles.intro}>
           <span className={styles.eyebrow}>OPEN CLOSET ACCOUNT</span>
           <h1>오픈클로젯 회원 탈퇴</h1>
-          <p>탈퇴 신청 방법과 삭제되는 회원 정보를 확인해주세요.</p>
+          <p>탈퇴 시 삭제되는 회원 정보를 확인해주세요.</p>
         </section>
 
         <section className={styles.card} aria-labelledby="deletion-info-title">
           <div className={styles.cardHeading}>
-            <span className={styles.step}>01</span>
             <div>
               <h2 id="deletion-info-title">삭제되는 정보</h2>
               <p>탈퇴가 완료되면 다음 회원 정보가 삭제됩니다.</p>
@@ -107,22 +106,6 @@ export default function DeleteAccount() {
             <strong>보관 기간</strong>
             <p>회원 정보는 탈퇴 완료 시 삭제되며, 별도로 보관되지 않습니다.</p>
           </div>
-        </section>
-
-        <section className={styles.card} aria-labelledby="deletion-steps-title">
-          <div className={styles.cardHeading}>
-            <span className={styles.step}>02</span>
-            <div>
-              <h2 id="deletion-steps-title">탈퇴 신청 방법</h2>
-              <p>아래 순서에 따라 계정 삭제를 요청할 수 있습니다.</p>
-            </div>
-          </div>
-
-          <ol className={styles.stepsList}>
-            <li>로그인 후 마이페이지에서 ‘내 정보 관리’를 선택합니다.</li>
-            <li>‘회원탈퇴’를 선택하고 비밀번호를 입력합니다.</li>
-            <li>‘탈퇴하기’를 누른 뒤 최종 확인하면 신청이 완료됩니다.</li>
-          </ol>
         </section>
 
         <section className={styles.passwordSection} aria-label="비밀번호 확인">
